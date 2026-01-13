@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Job Portal UI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   
+   <link rel="stylesheet" href="./job1.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Job Portal</h2>
+        <input type="text" placeholder="Search jobs...">
+    </header>
+
+    <div class="container">
+
+        <!-- FILTER -->
+        <div class="filter">
+            <h3>Filters</h3>
+            <label><input type="checkbox"> Full Time</label>
+            <label><input type="checkbox"> Part Time</label>
+            <label><input type="checkbox"> Remote</label>
+        </div>
+
+        <!-- JOBS -->
+        <div class="jobs" id="jobs"></div>
+
+    </div>
+
+    <!-- MODAL -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">×</span>
+            <h3>Apply Job</h3>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Email">
+            <textarea rows="4" placeholder="Cover Letter"></textarea>
+            <button style="margin-top:10px;" onclick="applyJob()">Submit</button>
+        </div>
+    </div>
+
+    <script src="./job3.js">
+      
+    </script>
+
+</body>
+
+</html>
